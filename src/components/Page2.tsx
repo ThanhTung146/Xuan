@@ -13,7 +13,7 @@ export default function Page2() {
 
   // --- Cập nhật danh sách đường dẫn hình ảnh ---
   const customImages = {
-    p1_directory: "./assets/1.png",
+    p1_directory: "./assets/1.PNG",
     p1_fileList: "./assets/2.png",
     p2_search: "./assets/3.png",
     p3_chat1: "./assets/4.png",
