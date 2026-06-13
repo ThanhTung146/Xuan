@@ -14,7 +14,7 @@ export default function Page3() {
   // --- Cập nhật hình ảnh chủ đề Công nghệ / AI phù hợp với tone màu ---
   const customImages = {
     // Ảnh nền background cho Part 2 
-    part2_bg: "/assets/g.png",
+    part2_bg: "/./assetsg.png",
     
     // Ảnh Thách thức: Gợi sự phức tạp, hỗn loạn của dữ liệu
     challenge: "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?q=80&w=1000&auto=format&fit=crop",

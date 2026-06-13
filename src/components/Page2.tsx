@@ -13,20 +13,20 @@ export default function Page2() {
 
   // --- Cập nhật danh sách đường dẫn hình ảnh ---
   const customImages = {
-    p1_directory: "/assets/1.png",
-    p1_fileList: "/assets/2.png",
-    p2_search: "/assets/3.png",
-    p3_chat1: "/assets/4.png",
-    p3_chat2: "/assets/5.png",
-    p4_trello: "/assets/6.png",
+    p1_directory: "./assets/1.png",
+    p1_fileList: "./assets/2.png",
+    p2_search: "./assets/3.png",
+    p3_chat1: "./assets/4.png",
+    p3_chat2: "./assets/5.png",
+    p4_trello: "./assets/6.png",
     // 3 ảnh cho Bài 5
     p5_imgs: [
-      "/assets/7.jpg", // Canva editor
-      "/assets/8.png", // DALL-E gen 1
-      "/assets/9.jpg"  // DALL-E gen 2
+      "./assets/7.jpg", // Canva editor
+      "./assets/8.png", // DALL-E gen 1
+      "./assets/9.jpg"  // DALL-E gen 2
     ],
     // Ảnh Infographic cho Bài 6
-    p6_infographic: "/assets/10.png",
+    p6_infographic: "./assets/10.png",
   };
 
   const p1Text = {
