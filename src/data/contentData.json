@@ -1,0 +1,214 @@
+{
+  "theme": {
+    "colors": {
+      "deepBackground": "#0C0A09",
+      "surfaceCard": "#1C1917",
+      "accent1": "#E5B869",
+      "accent2": "#FF6B35"
+    }
+  },
+  "content": {
+    "page1": {
+      "hero": {
+        "title": "Portfolio Học Tập",
+        "description": "Portfolio này được thiết kế để hệ thống hóa toàn bộ kiến thức và sản phẩm thực hành từ môn học \"Nhập môn Công nghệ số và Ứng dụng Trí tuệ nhân tạo\". Thông qua dự án, em muốn minh chứng năng lực ứng dụng công nghệ linh hoạt của bản thân, từ việc tổ chức dữ liệu khoa học, tìm kiếm thông tin đến khả năng vận dụng AI một cách sáng tạo và có trách nhiệm. Đây sẽ là một \"bản CV số\" chuyên nghiệp, giúp em dễ dàng lưu trữ và chia sẻ năng lực thực tế với giảng viên cũng như các nhà tuyển dụng trong tương lai. Mục tiêu lớn nhất của em khi tham gia môn học này là làm chủ các công cụ công nghệ số cơ bản và hiểu sâu về cách vận dụng Trí tuệ nhân tạo vào thực tế học tập. Thông qua việc thực hiện dự án này, em muốn rèn luyện tư duy tổ chức dữ liệu khoa học, kỹ năng khai thác thông tin nâng cao và kỹ thuật viết prompt chuyên nghiệp. Bên cạnh đó, em định hướng bản thân trở thành một người sử dụng công nghệ có trách nhiệm, luôn tôn trọng đạo đức và giữ vững tính liêm chính học thuật. Về lâu dài, những năng lực số cốt lõi này sẽ là bệ phóng vững chắc giúp em tối ưu hóa hiệu suất và giải quyết các bài toán chuyên ngành một cách sáng tạo.",
+        "image": "./assets/p1_hero_profile_01.jpg"
+      },
+      "info": {
+        "title": "Thông tin cá nhân",
+        "details": [
+          {
+            "label": "Họ và tên",
+            "value": "Đào Thanh Xuân"
+          },
+          {
+            "label": "Ngành học",
+            "value": "Nhật Bản học"
+          }
+        ],
+        "hobbies": [
+          {
+            "title": "Chạy bộ",
+            "icon": "./assets/p1_icon_run_02.svg"
+          },
+          {
+            "title": "Đạp xe",
+            "icon": "./assets/p1_icon_bike_03.svg"
+          },
+          {
+            "title": "Xem phim",
+            "icon": "./assets/p1_icon_movie_04.svg"
+          },
+          {
+            "title": "Học ngoại ngữ",
+            "icon": "./assets/p1_icon_language_05.svg"
+          }
+        ]
+      }
+    },
+    "page2": {
+      "title": "Các dự án cá nhân",
+      "projects": [
+        {
+          "id": "project1",
+          "title": "Bài tập 1 - Bài 1: Máy tính và các thiết bị ngoại vi",
+          "image": "./assets/p2_project_folder_01.jpg",
+          "highlights": [
+            {
+              "title": "Quy tắc tổ chức thư mục",
+              "text": "Hệ thống thư mục được phân chia theo nguyên tắc \"Từ vĩ mô đến vi mô\" và kết hợp đánh số thứ tự (1, 2, 3...). Việc đánh số giúp các thư mục luôn hiển thị theo đúng luồng công việc tự nhiên thay vì bị sắp xếp lộn xộn theo bảng chữ cái mặc định của hệ điều hành."
+            },
+            {
+              "title": "Quy tắc đặt tên tệp",
+              "text": "Các tệp tin được đặt tên theo cú pháp nhất quán: [Số_chương][STT_Bài_Tập][Tên_Bài_Tập]_[Phiên_bản]."
+            },
+            {
+              "title": "Phân tích lợi ích",
+              "text": "Cách tổ chức này giúp tối ưu hóa việc quản lý dữ liệu cá nhân. Cấu trúc STT giúp các tệp tự động xếp theo đúng thứ tự. Việc gắn nhãn phiên bản (v1, v2, Final) giúp theo dõi lịch sử chỉnh sửa, tránh ghi đè nhầm hoặc mất mát dữ liệu quan trọng trong quá trình làm việc nhóm và lưu trữ lâu dài."
+            }
+          ]
+        },
+        {
+          "id": "project2",
+          "title": "Bài 2: Khai thác dữ liệu và thông tin",
+          "image": "./assets/p2_project_craap_02.png",
+          "table": {
+            "title": "Phân tích và Đánh giá nguồn tin theo tiêu chí CRAAP",
+            "rows": [
+              {"criteria": "Tính thời sự (Currency)", "analysis": "Tài liệu được xuất bản trong vòng 3 năm trở lại đây, đảm bảo dữ liệu về AI và công nghệ giáo dục không bị lỗi thời."},
+              {"criteria": "Độ tin cậy (Reliability)", "analysis": "Được xuất bản trên tên miền .edu.vn của một trường Đại học chính quy, thông tin có trích dẫn nguồn gốc rõ ràng ở cuối bài."},
+              {"criteria": "Thẩm quyền (Authority)", "analysis": "Tác giả là các chuyên gia, giảng viên có học hàm/học vị thuộc lĩnh vực Công nghệ thông tin và Khoa học giáo dục."},
+              {"criteria": "Tính khách quan (Purpose)", "analysis": "Mục đích của tài liệu là cung cấp kiến thức học thuật, nghiên cứu khoa học, không chứa yếu tố quảng cáo thương mại hay định kiến cá nhân."}
+            ]
+          },
+          "highlights": [
+            {
+              "title": "Phân tích chiến lược tìm kiếm",
+              "text": "Thay vì sử dụng các từ khóa đơn lẻ thông thường, chiến lược ở đây là kết hợp đa toán tử để tạo ra một bộ lọc nhiều lớp, giúp loại bỏ hoàn toàn các tin tức rác hoặc bài viết SEO kém chất lượng. Bằng cách giới hạn không gian tìm kiếm (site:.edu.vn) và định dạng tệp học thuật (filetype:pdf), kết quả trả về được thu hẹp trực tiếp vào các nghiên cứu chính thống."
+            },
+            {
+              "title": "Tầm quan trọng của việc đánh giá thông tin",
+              "text": "Trong bối cảnh thông tin số bùng nổ, đặc biệt là các nội dung do AI tạo ra hàng loạt, việc áp dụng khung đánh giá CRAAP (Tính thời sự - Độ tin cậy - Thẩm quyền - Tính khách quan) là bước kiểm duyệt bắt buộc. Quá trình này giúp nâng cao năng lực phản biện, đảm bảo tính toàn vẹn và liêm chính học thuật khi trích dẫn tài liệu cho các dự án nghiên cứu."
+            }
+          ]
+        },
+        {
+          "id": "project3",
+          "title": "Bài 3: Viết Prompt hiệu quả cho các tác vụ học tập",
+          "image": "./assets/p2_project_prompt_03.jpg",
+          "body": "Phân tích cơ chế hoạt động của AI (Prompt Engineering): Sự khác biệt cốt lõi nằm ở cách các Mô hình Ngôn ngữ Lớn (LLMs) xử lý thông tin. LLM hoạt động dựa trên cơ chế dự đoán từ tiếp theo (token prediction) trong một không gian xác suất khổng lồ. Khi dùng Prompt cơ bản, ngữ cảnh quá rộng khiến AI phải \"đoán\" ý định của người dùng, dẫn đến kết quả phân tán và có nguy cơ \"ảo giác\" (hallucination). Ngược lại, Prompt cải tiến cung cấp các \"vector ngữ cảnh\" rõ ràng (Vai trò, Định dạng, Đối tượng, Ràng buộc). Việc này giúp thu hẹp đáng kể không gian xác suất, ép AI phải truy xuất dữ liệu trong một giới hạn hẹp và chính xác, từ đó tạo ra kết quả tối ưu, kiểm soát hoàn toàn chất lượng đầu ra."
+        },
+        {
+          "id": "project4",
+          "title": "Bài 4: Giao tiếp và hợp tác trong môi trường số",
+          "image": "./assets/p2_project_trello_04.png",
+          "highlights": [
+            {
+              "title": "Triển khai mô hình Agile/Kanban",
+              "text": "Dự án áp dụng bảng Trello theo phương pháp Kanban (To Do - Doing - Done) để trực quan hóa toàn bộ luồng công việc. Thay vì giao việc qua tin nhắn dễ trôi mất, mọi nhiệm vụ đều được module hóa thành các \"Thẻ công việc\" (Cards)."
+            },
+            {
+              "title": "Minh bạch hóa trách nhiệm",
+              "text": "Tính năng Assign Members giúp xác định rõ ai làm việc gì, tránh tình trạng đùn đẩy hoặc trùng lặp công việc."
+            },
+            {
+              "title": "Quản trị tiến độ và rủi ro",
+              "text": "Sử dụng Labels (Nhãn màu) để phân loại mức độ ưu tiên và Due Dates (Ngày hết hạn) kết hợp lời nhắc tự động giúp nhóm kiểm soát chặt chẽ timeline, phát hiện sớm các \"nút thắt\" (bottlenecks) ở cột \"Đang làm\" để kịp thời hỗ trợ nhau."
+            },
+            {
+              "title": "Chia nhỏ rào cản",
+              "text": "Việc dùng Checklists trong mỗi nhiệm vụ lớn giúp các thành viên dễ dàng theo dõi tiến độ hoàn thành theo từng % nhỏ, tạo động lực tâm lý tốt hơn khi làm việc từ xa."
+            }
+          ]
+        },
+        {
+          "id": "project5",
+          "title": "Bài 5: Sáng tạo nội dung số",
+          "highlights": [
+            {
+              "title": "Giai đoạn 1 - Lên ý tưởng & Copywriting (với ChatGPT)",
+              "text": "Sử dụng Prompt có cấu trúc rõ ràng để định hướng AI viết nội dung súc tích, nhắm đúng insight (sự thật ngầm hiểu) của sinh viên đại học.",
+              "image": "./assets/p2_workflow_chatgpt_05.jpg"
+            },
+            {
+              "title": "Giai đoạn 2 - Thiết kế hình ảnh (với Microsoft Copilot / Bing Image Creator)",
+              "text": "Chuyển đổi ý tưởng trừu tượng thành hình ảnh 3D trực quan bằng cách sử dụng các từ khóa mô tả phong cách nghệ thuật (vibrant, futuristic, 4k).",
+              "image": "./assets/p2_workflow_copilot_06.jpg"
+            },
+            {
+              "title": "Giai đoạn 3 - Biên tập & Hoàn thiện (với Canva)",
+              "text": "Lắp ghép các nguyên liệu từ AI, tinh chỉnh bố cục (layout) và nghệ thuật chữ (typography) để đảm bảo tính thẩm mỹ và chuyên nghiệp cho sản phẩm cuối cùng.",
+              "image": "./assets/p2_workflow_canva_07.jpg"
+            }
+          ],
+          "lessons": "Bài học rút ra: Việc sáng tạo với AI không phải là \"khoán trắng\" cho máy móc, mà người dùng đóng vai trò là \"Đạo diễn\" (Creative Director), biết cách chia nhỏ tác vụ và chọn đúng công cụ AI mạnh nhất cho từng khâu."
+        },
+        {
+          "id": "project6",
+          "title": "Bài 6: Sử dụng AI có trách nhiệm trong học tập và nghiên cứu",
+          "image": "./assets/p2_project_ethics_08.png",
+          "principles": [
+            {"title": "Nguyên tắc Minh bạch", "text": "Luôn công khai và ghi nguồn rõ ràng các phần nội dung, ý tưởng hoặc hình ảnh có sự hỗ trợ của Trí tuệ nhân tạo. Không bao giờ nhận sản phẩm của AI là tác phẩm nguyên gốc của mình."},
+            {"title": "Nguyên tắc Kiểm chứng (Fact-checking)", "text": "Tuyệt đối không trích dẫn trực tiếp số liệu, sự kiện lịch sử hay tài liệu khoa học do AI cung cấp nếu chưa đối chiếu và xác thực chéo với ít nhất một nguồn hàn lâm hoặc nguồn tin cậy độc lập."},
+            {"title": "Nguyên tắc Bảo mật", "text": "Không nhập các dữ liệu cá nhân nhạy cảm, thông tin nội bộ chưa được công bố hoặc tài sản trí tuệ của người khác vào các công cụ AI cộng đồng để tránh rủi ro rò rỉ dữ liệu."},
+            {"title": "Nguyên tắc Tôn trọng Bản quyền", "text": "Khi sử dụng AI tạo ảnh/âm thanh, luôn ý thức về rủi ro vi phạm bản quyền và ưu tiên sử dụng cho mục đích học tập, phi thương mại."},
+            {"title": "Nguyên tắc Tư duy Độc lập", "text": "Coi AI là \"Trợ lý\", không phải \"Người thay thế\". Luôn tự mình định hướng dàn ý và kiểm duyệt logic cuối cùng để không làm thui chột tư duy phản biện của bản thân."}
+          ],
+          "challenges": {
+            "issue": "Hiện tượng \"AI Hallucination\" (Ảo giác AI) – khi máy học tự bịa ra các trích dẫn học thuật, tên sách, hoặc tên tác giả có vẻ rất thật nhưng hoàn toàn không tồn tại. Nếu sinh viên phụ thuộc mù quáng sẽ dẫn đến vi phạm nghiêm trọng liêm chính học thuật.",
+            "solution": "Xây dựng thói quen \"Zero-Trust\" (Không tin tưởng tuyệt đối) với AI. Khi dùng AI để tìm tài liệu, bắt buộc phải dùng các Search Engine học thuật (như Google Scholar, ResearchGate) để tìm kiếm ngược lại tên tài liệu đó. Nếu không tìm thấy bản PDF gốc hoặc link DOI hợp lệ, lập tức loại bỏ thông tin đó khỏi bài nghiên cứu."
+          }
+        },
+        {
+          "id": "reports",
+          "title": "Link Báo cáo",
+          "ctaIcon": "./assets/p2_icon_download_09.svg",
+          "links": [
+            {"label": "Bài 1", "url": "https://docs.google.com/document/d/1ZrIO0KqsU12J2ZGgA1rAXtnaM-4MIeXrIPKkfy4c5pU/edit?usp=sharing"},
+            {"label": "Bài 2", "url": "https://docs.google.com/document/d/1Ie4AjnRPr0tlH5kfxfJtipMMMCNi-Xp75ebvKM9XGuo/edit?usp=sharing"},
+            {"label": "Bài 3", "url": "https://docs.google.com/document/d/1x7xk_xT45yFQ82pknv3bVLJejvjPPzj-JJhJn5Lcoa0/edit?usp=sharing"},
+            {"label": "Bài 4", "url": "https://docs.google.com/document/d/1gPDKurHlro3oh5_0oLyc_y7z_ZTIdF6Qko-MpeUjWls/edit?usp=sharing"},
+            {"label": "Bài 5", "url": "https://docs.google.com/document/d/1GSEHra_yZCX3zflBUjgDgKU079IfoG37k_qOdXrvrZ0/edit?usp=sharing"},
+            {"label": "Bài 6", "url": "https://docs.google.com/document/d/1YIJkpw7_yGJE49RGfWJqIIjy7Ml7FU80vPHknUgBqP0/edit?usp=sharing"}
+          ]
+        }
+      ]
+    },
+    "page3": {
+      "title": "TỔNG KẾT & ĐÁNH GIÁ BẢN THÂN",
+      "sections": [
+        {
+          "id": "reflection_1",
+          "title": "1. Nhìn lại hành trình: Sự trưởng thành và Kỹ năng gặt hái",
+          "image": "./assets/p3_reflection_journey_01.jpg",
+          "intro": "Trước khi tham gia môn học \"Nhập môn Công nghệ số và Ứng dụng Trí tuệ nhân tạo\", em thường sử dụng công nghệ một cách bản năng và thiếu hệ thống. Tuy nhiên, hành trình xây dựng Portfolio này đã đánh dấu một bước chuyển mình lớn trong tư duy số của bản thân:",
+          "points": [
+            {"title": "Tư duy quản trị dữ liệu", "text": "Em đã hiểu được tầm quan trọng của việc tổ chức \"sạch\" thông qua cây thư mục và quy tắc đặt tên tệp. Điều này giúp tối ưu hóa đáng kể thời gian tìm kiếm và làm việc nhóm."},
+            {"title": "Làm chủ công nghệ thay vì phụ thuộc", "text": "Từ việc tìm kiếm thông tin bằng đa toán tử cho đến kỹ thuật Prompt Engineering, em nhận ra công nghệ mạnh hay yếu phụ thuộc hoàn toàn vào cách chúng ta ra lệnh và tư duy phản biện của người dùng."},
+            {"title": "Sáng tạo có trách nhiệm", "text": "Việc tiếp cận với khái niệm \"AI có trách nhiệm\" giúp em định hình một phong cách làm việc chuyên nghiệp, luôn đặt tính liêm chính học thuật và đạo đức công nghệ lên hàng đầu."}
+          ]
+        },
+        {
+          "id": "reflection_2",
+          "title": "2. Thách thức lớn nhất và Cách vượt qua",
+          "challengeImage": "./assets/p3_reflection_challenge_02.png",
+          "solutionImage": "./assets/p3_reflection_solution_03.png",
+          "points": [
+            {"title": "Thách thức", "text": "Khó khăn lớn nhất của em là làm sao để phối hợp nhịp nhàng giữa các công cụ AI khác nhau (ChatGPT, Bing Image Creator, Canva) mà không làm mất đi bản sắc cá nhân trong sản phẩm nội dung số, cũng như việc kiểm soát lỗi \"ảo giác\" của AI khi tìm kiếm tài liệu."},
+            {"title": "Cách vượt qua", "text": "Em đã tự rèn luyện tư duy \"Zero-Trust\" (Không tin tưởng tuyệt đối vào AI) bằng cách luôn đối chiếu chéo thông tin với các nguồn chính thống. Đồng thời, em học cách đóng vai trò là một \"Đạo diễn\", sử dụng AI làm trợ lý đắc lực để hiện thực hóa ý tưởng thay vì để AI làm thay toàn bộ."}
+          ]
+        },
+        {
+          "id": "reflection_3",
+          "title": "3. Tầm nhìn và Kế hoạch áp dụng trong tương lai",
+          "image": "./assets/p3_reflection_vision_04.jpg",
+          "intro": "Những kỹ năng số và tư duy AI tích lũy từ dự án này không dừng lại ở phạm vi môn học, mà sẽ là bệ phóng vững chắc cho em trong tương lai:",
+          "points": [
+            {"title": "Trong học tập", "text": "Em sẽ tiếp tục áp dụng bảng Kanban (Trello) để quản lý các bài tập lớn, đồng thời dùng các prompt nâng cao để biến AI thành một \"người gia sư\" đồng hành, giúp tóm tắt các tài liệu học thuật phức tạp."},
+            {"title": "Trong phát triển sự nghiệp", "text": "Portfolio này chính là viên gạch đầu tiên cho thương hiệu cá nhân của em trên không gian số. Em sẽ tiếp tục cập nhật các dự án mới vào đây để biến nó thành một hồ sơ năng lực trực tuyến (Digital Portfolio) chuyên nghiệp, sẵn sàng kết nối với các nhà tuyển dụng ngay khi ra trường."}
+          ]
+        }
+      ]
+    }
+  }
+}
